@@ -1,0 +1,543 @@
+[{
+  "type": "dataframereader",
+  "message0": "Read Dataframe %1 File name to read from %2 Sheet, if excel file? %3 %4",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_value",
+      "name": "file_name",
+      "check": "String"
+    },
+    {
+      "type": "field_input",
+      "name": "NAME",
+      "text": "sheet1"
+    },
+    {
+      "type": "input_value",
+      "name": "NAME"
+    }
+  ],
+  "colour": 230,
+  "tooltip": "\"Reads a Dataframe from file\"",
+  "helpUrl": ""
+},
+{
+  "type": "normalize",
+  "message0": "Normalize the Dataframe to: %1 %2",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_dropdown",
+      "name": "Normalization Data",
+      "options": [
+        [
+          "ARS_Condie1993",
+          "ArcheanCratonicShale from Condie (1993)"
+        ],
+        [
+          "Chondrite_MS95",
+          "Model of Chondrite from McDonough & Sun (1995)"
+        ],
+        [
+          "EUS_Bau2018",
+          "EuropeanShale from Bau et al. (2018)"
+        ]
+      ]
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "Normalize Data using Pyrolite",
+  "helpUrl": "https://pyrolite.readthedocs.io/en/develop/examples/geochem/normalization.html"
+},
+{
+  "type": "denormalize",
+  "message0": "Denornamlize Dataframe from: %1 %2",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_dropdown",
+      "name": "NAME",
+      "options": [
+        [
+          "option",
+          "OPTIONNAME"
+        ],
+        [
+          "option",
+          "OPTIONNAME"
+        ],
+        [
+          "option",
+          "OPTIONNAME"
+        ]
+      ]
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "Denormalize the data",
+  "helpUrl": "https://pyrolite.readthedocs.io/en/develop/examples/geochem/normalization.html"
+},
+{
+  "type": "add_geo_locations",
+  "message0": "Add Geo Locations %1 Longitude Column: %2 %3 Latitude Column: %4 %5 Column name for labels: %6 %7",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_input",
+      "name": "longitude",
+      "text": "Longitude"
+    },
+    {
+      "type": "input_value",
+      "name": "lon",
+      "check": "String"
+    },
+    {
+      "type": "field_input",
+      "name": "latitude",
+      "text": "Latitude"
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "String"
+    },
+    {
+      "type": "field_input",
+      "name": "geo_loc_column",
+      "text": "geo_locations_name"
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "String"
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "Add geo locations from natural earth data and other sources.",
+  "helpUrl": ""
+},
+{
+  "type": "convert_pmol_ppm",
+  "message0": "Convert Xmol/Kg to mass ppm",
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "filter_regions",
+  "message0": "Filter Data to Region %1 Latitude South %2 %3 Latitude North %4 %5 Longitude West %6 %7 Longitude East %8 %9",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_number",
+      "name": "lat_min",
+      "value": -90,
+      "min": -90,
+      "max": 90,
+      "precision": 0.001
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "Number"
+    },
+    {
+      "type": "field_number",
+      "name": "lat_max",
+      "value": 90,
+      "min": -90,
+      "max": 90,
+      "precision": 0.001
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "Number"
+    },
+    {
+      "type": "field_number",
+      "name": "lot_min",
+      "value": -180,
+      "min": -180,
+      "max": 180,
+      "precision": 0.001
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "Number"
+    },
+    {
+      "type": "field_number",
+      "name": "lot_max",
+      "value": 180,
+      "min": -180,
+      "max": 180,
+      "precision": 0.001
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "compute_y_anomaly",
+  "message0": "Compute Y Anomaly %1 Y anomaly column name %2 %3",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_input",
+      "name": "y_column",
+      "text": "y_anomaly"
+    },
+    {
+      "type": "input_value",
+      "name": "y_column_name",
+      "check": "String"
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "Computes the Y anomaly as Y /(0.5Ho+0.5Dy)",
+  "helpUrl": ""
+},
+{
+  "type": "make_ree_plot",
+  "message0": "Compute REE/REY Plot %1 Outfile: %2",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_value",
+      "name": "NAME",
+      "check": "String"
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "Plots REE or REY, if Y is in the data",
+  "helpUrl": ""
+},
+{
+  "type": "dataframe_writer",
+  "message0": "Write DataFrame as CSV %1 %2 %3",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "outfile",
+      "text": "Outfile:"
+    },
+    {
+      "type": "input_value",
+      "name": "outfile",
+      "check": "String"
+    }
+  ],
+  "previousStatement": "Dataframe",
+  "nextStatement": "Dataframe",
+  "colour": 230,
+  "tooltip": "Writes a Dataframe to a csv file",
+  "helpUrl": ""
+},
+{
+  "type": "pipeline_fragement",
+  "message0": "Pipeline Fragment %1 %2 Number of this fragment %3 %4 %5 Computation within this fragement %6 %7 Variable for output of fragment %8",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_value",
+      "name": "pipe_name",
+      "check": "Number"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "frag_description",
+      "text": "Description of this fragment"
+    },
+    {
+      "type": "input_value",
+      "name": "description",
+      "check": "String"
+    },
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_statement",
+      "name": "pipe_body"
+    },
+    {
+      "type": "input_value",
+      "name": "pipe_output"
+    }
+  ],
+  "inputsInline": false,
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "pipeline",
+  "message0": "Pipeline %1 %2 Pipeline steps %3 %4",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_statement",
+      "name": "pipeline"
+    }
+  ],
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "pipeline_fragement_shadow",
+  "message0": "%1 %2",
+  "args0": [
+    {
+      "type": "field_label_serializable",
+      "name": "fragement_number",
+      "text": "pipeline fragment"
+    },
+    {
+      "type": "input_value",
+      "name": "pipe_fragement",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "df_merge",
+  "message0": "Merge Dataframe %1 %2 %3 %4 %5 %6",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "df_a",
+      "text": "Frame A"
+    },
+    {
+      "type": "input_value",
+      "name": "Frame A"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "df_b",
+      "text": "Frame B"
+    },
+    {
+      "type": "input_value",
+      "name": "Frame B"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 30,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "sava_dataframe_as_variable",
+  "message0": "Save Dataframe as Variable %1 %2 %3",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "var",
+      "text": "Variable name:"
+    },
+    {
+      "type": "input_value",
+      "name": "varibale_name"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 230,
+  "tooltip": "Makes the dataframe accessible in a variable",
+  "helpUrl": ""
+},
+{
+  "type": "get_tetraden_model",
+  "message0": "Fit Tetraden and model %1 Should save the model %2",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_dropdown",
+      "name": "NAME",
+      "options": [
+        [
+          "yes",
+          "write_model"
+        ],
+        [
+          "no",
+          "discard_model"
+        ],
+        [
+          "option",
+          "OPTIONNAME"
+        ]
+      ]
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 230,
+  "tooltip": "Fit the lambda and tau parameters describing the tetraden effect in the REE pattern",
+  "helpUrl": ""
+},
+{
+  "type": "select_columns",
+  "message0": "Select Columns %1 %2 %3",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "columns",
+      "text": "columns"
+    },
+    {
+      "type": "input_value",
+      "name": "columns"
+    }
+  ],
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "plot_basemap",
+  "message0": "Plot Locations of Samples on Map %1 %2 %3",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "field_label_serializable",
+      "name": "NAME",
+      "text": "Outfile:"
+    },
+    {
+      "type": "input_value",
+      "name": "NAME"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "dendogram",
+  "message0": "Create Dendogram %1 Columns: %2 Outfile: %3",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_value",
+      "name": "columns"
+    },
+    {
+      "type": "input_value",
+      "name": "outfile"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 230,
+  "tooltip": "",
+  "helpUrl": ""
+},
+{
+  "type": "cluster_hirachical",
+  "message0": "Cluster Data Hirachically %1 Columns: %2 Distance Threshold: %3 Label Column: %4",
+  "args0": [
+    {
+      "type": "input_dummy"
+    },
+    {
+      "type": "input_value",
+      "name": "columns"
+    },
+    {
+      "type": "input_value",
+      "name": "threashold"
+    },
+    {
+      "type": "input_value",
+      "name": "label_columns"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 230,
+  "tooltip": "Computes cluster labels and adds them to the dataframe under given column name",
+  "helpUrl": ""
+}]

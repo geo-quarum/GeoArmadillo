@@ -1,0 +1,1279 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><block type="factory_base" id="OXJpXcdZNZ83[|E+sHLw" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="NONE"></mutation>
+    <field name="NAME">DataFrameReader</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">NONE</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="C76b+Zu6%4w50}Fzvv$z">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="U}r(AyN3Ph*+^g~5JSLT">
+            <field name="TEXT">Read Dataframe</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="G[u2kYTP-Uua,)XLa~#u">
+            <field name="INPUTNAME">file_name</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id="o]40,bhTLt,hz-hy*8G~">
+                <field name="TEXT">File name to read from</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="$0uSQpn%Pr7@AScHSe*2"></shadow>
+              <block type="type_string" id="?90?}A==AiV?mG8yjY^p"></block>
+            </value>
+            <next>
+              <block type="input_value" id="]:k=LYl26jT)Lv!H^F0K">
+                <field name="INPUTNAME">NAME</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="?$D%ueO4QvAep+s*3(cn">
+                    <field name="TEXT">Sheet, if excel file?</field>
+                    <next>
+                      <block type="field_input" id=")IjnilN_$U]L`Szl2_Sr">
+                        <field name="TEXT">sheet1</field>
+                        <field name="FIELDNAME">NAME</field>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="9B[w/bU5%5{|JJ0ltE5,"></shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="Xj#H3ssoWR99BGo%7C;i" deletable="false" movable="false">
+        <field name="TEXT">"Reads a Dataframe from file"</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="mNb412cicv!hFhO^oZW," deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="[!p+%Sy9?:}IY`]Yka2E">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="vwxh@$VPQ0fLs80)0dCm" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">normalize</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="#tQ6(UQZ6/}j7$fl663W">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="[ntKbL:3s3s`LCJn3Th{">
+            <field name="TEXT">Normalize the Dataframe to:</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_dummy" id="@:2_@]0h,j[d7yXjP:aE">
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_dropdown" id="[R~^~[N+K#KxClR`pVVK">
+                <mutation options="[&quot;text&quot;,&quot;text&quot;,&quot;text&quot;]"></mutation>
+                <field name="FIELDNAME">Normalization Data</field>
+                <field name="USER0">ARS_Condie1993</field>
+                <field name="CPU0">ArcheanCratonicShale from Condie (1993)</field>
+                <field name="USER1">Chondrite_MS95</field>
+                <field name="CPU1">Model of Chondrite from McDonough &amp; Sun (1995)</field>
+                <field name="USER2">EUS_Bau2018</field>
+                <field name="CPU2">EuropeanShale from Bau et al. (2018)</field>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="!jw$7)?-E1!?fdvL9JGK" deletable="false" movable="false">
+        <field name="TEXT">Normalize Data using Pyrolite</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="~(?96446{]|knKVPX{*7" deletable="false" movable="false">
+        <field name="TEXT">https://pyrolite.readthedocs.io/en/develop/examples/geochem/normalization.html</field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="0nR/]hfl(UFFjb;28Cv["></shadow>
+      <block type="type_other" id="2:b[r.R{KjVQn@A?%k*[">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id=":+z%3`$C4+c5(LUx:VMl"></shadow>
+      <block type="type_other" id="xGOqm_Wlz=k~%E.tbU=2">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="0_}ktI2s!K{?Qk9xuAU/">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="s]2Jr5[Pfk./Awc$)*qO" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">denormalize</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="V7CR-,KpGkOTMX!soxQ8">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="3~[[0.qJEE:%$l9n5zVw">
+            <field name="TEXT">Denornamlize Dataframe from:</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_dummy" id="]q`Oz1z^}-](+1qLrjyC">
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_dropdown" id="u[(Bw8-H^DA_9o=edcFC">
+                <mutation options="[&quot;text&quot;,&quot;text&quot;,&quot;text&quot;]"></mutation>
+                <field name="FIELDNAME">NAME</field>
+                <field name="USER0">option</field>
+                <field name="CPU0">OPTIONNAME</field>
+                <field name="USER1">option</field>
+                <field name="CPU1">OPTIONNAME</field>
+                <field name="USER2">option</field>
+                <field name="CPU2">OPTIONNAME</field>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="z!pbZ(Dx6R)9|6W+ZQph" deletable="false" movable="false">
+        <field name="TEXT">Denormalize the data</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="/!WYPmhoZKk6;sOY7@,i" deletable="false" movable="false">
+        <field name="TEXT">https://pyrolite.readthedocs.io/en/develop/examples/geochem/normalization.html</field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="q08ik6xPe~0@2[M~r8?q"></shadow>
+      <block type="type_other" id=")C-J=BoTh42Ifd5C[FIj">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="rH@~M)M6NAm,}rD`(?I1"></shadow>
+      <block type="type_other" id="w2(N0A^pswfsnho];W-f">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="_b;Oj-9VQlo(RH,?^Me2">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id=":Co|]r_9sSST$E%`/6#U" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">add_geo_locations</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="4#ve0P^~aH3:2U;GOO)Y">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="?Tkg^vxWhPTGWej5?YLl">
+            <field name="TEXT">Add Geo Locations</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="vQhxh+..Tb@MQq:hq2Xj">
+            <field name="INPUTNAME">lon</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id=")If]NrshX~UdxWzHoxd7">
+                <field name="TEXT">Longitude Column:</field>
+                <next>
+                  <block type="field_input" id="KfrGe3GJ/{?Cn$F{654]">
+                    <field name="TEXT">Longitude</field>
+                    <field name="FIELDNAME">longitude</field>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id=";{H/%gI)#T*T|-)t)#UL"></shadow>
+              <block type="type_string" id=")HvSZg$ZJ|9S1as};So/"></block>
+            </value>
+            <next>
+              <block type="input_value" id=":k)wkg}Vz]Q3h[$2F[XO">
+                <field name="INPUTNAME">NAME</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="G$w4/-#W8cA9v:oA!T(h">
+                    <field name="TEXT">Latitude Column:</field>
+                    <next>
+                      <block type="field_input" id="~k;q.yi3f*VNj|vVjgtD">
+                        <field name="TEXT">Latitude</field>
+                        <field name="FIELDNAME">latitude</field>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="EHFzAx;-^u_K,RX]+dwb"></shadow>
+                  <block type="type_string" id="/;c%$$#qiA,m,:O1p0qi"></block>
+                </value>
+                <next>
+                  <block type="input_value" id="3h(`vRG)=?k6OC.:G|,D">
+                    <field name="INPUTNAME">NAME</field>
+                    <field name="ALIGN">LEFT</field>
+                    <statement name="FIELDS">
+                      <block type="field_static" id=";r;^*=C,*r=ou8eBNgkP">
+                        <field name="TEXT">Column name for labels:</field>
+                        <next>
+                          <block type="field_input" id="EgW|%h*FLOL6OU#!J~K@">
+                            <field name="TEXT">geo_locations_name</field>
+                            <field name="FIELDNAME">geo_loc_column</field>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <value name="TYPE">
+                      <shadow type="type_null" id="%lFA=IJxx4Z2?$,/:zJ_"></shadow>
+                      <block type="type_string" id="[!?pW3Eoy,iIu-cWhW_k"></block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id=")IA28Qk=0T-Ia.3cE=ZC" deletable="false" movable="false">
+        <field name="TEXT">Add geo locations from natural earth data and other sources.</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="rkQ)WU!uno;_CPpYxSHm" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="^O%D3TI3X{H8?2:CXBY8"></shadow>
+      <block type="type_other" id=",7QmsjPCNs1T2EF3w00U">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="@R4K$IlD=VkADs%dk`-?"></shadow>
+      <block type="type_other" id="baaZhS3@Zs~P}!Rzi|uU">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="fPP|s;gSp_ce?QFyO_1h">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="e_}A1.4$Xy#qwt,QL_V?" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">convert_pmol_ppm</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="SkJ_yN)J3LXfWS`JU#hL">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="@)X7t3fa/TXy+s2UX_QD">
+            <field name="TEXT">Convert Xmol/Kg to mass ppm</field>
+          </block>
+        </statement>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="Fuz739!3E-W:oGzTqI2g" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="7W9#k+mKtKF3kLhf~.FB" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="JSn^wQR6SS6o6*3G8L{q"></shadow>
+      <block type="type_other" id="N`jp67!xI6E]KX~[7U9@">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="4srnaXo;9OYf5rZox-k,"></shadow>
+      <block type="type_other" id="bq3GC1!GbFO*gDl]3k|#">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="A(`0a_;C)MWx]g4#D,R#">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="75BHyx~g4GVv2q|0ff6/" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">filter_regions</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="dVTnDV:e5||dL2zuzuU!">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="FM3^O10D#5UzLS%wAV,_">
+            <field name="TEXT">Filter Data to Region</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id=".3.WG{B,I7TA6EAohUcw">
+            <field name="INPUTNAME">NAME</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id="u^h$Czr^jY5u^N~w:^M+">
+                <field name="TEXT">Latitude South</field>
+                <next>
+                  <block type="field_number" id="KY|Sk!7]Lm;#p-WO)S.g">
+                    <field name="VALUE">-90</field>
+                    <field name="FIELDNAME">lat_min</field>
+                    <field name="MIN">-90</field>
+                    <field name="MAX">90</field>
+                    <field name="PRECISION">0.001</field>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="3XSl0=P|xbuBHFRvav[1"></shadow>
+              <block type="type_number" id="4n~G{pVP/uaE#OXws:tO"></block>
+            </value>
+            <next>
+              <block type="input_value" id="*IG;g+#c7!}%M6ZJ(Dhp">
+                <field name="INPUTNAME">NAME</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="`fm.]=x:*Q@~g6G?$0[@">
+                    <field name="TEXT">Latitude North</field>
+                    <next>
+                      <block type="field_number" id="vLNm,5sr/^#e=M|`rYcf">
+                        <field name="VALUE">90</field>
+                        <field name="FIELDNAME">lat_max</field>
+                        <field name="MIN">-90</field>
+                        <field name="MAX">90</field>
+                        <field name="PRECISION">0.001</field>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="3XSl0=P|xbuBHFRvav[1"></shadow>
+                  <block type="type_number" id="%O?qm5h6melt3,Z]%EC1"></block>
+                </value>
+                <next>
+                  <block type="input_value" id="szk{_RWk)l-45M/Id{~^">
+                    <field name="INPUTNAME">NAME</field>
+                    <field name="ALIGN">LEFT</field>
+                    <statement name="FIELDS">
+                      <block type="field_static" id="6qtPVv1UiXao#{o?dy.u">
+                        <field name="TEXT">Longitude West</field>
+                        <next>
+                          <block type="field_number" id="6/iViP0~doDuW#}b;t*1">
+                            <field name="VALUE">-180</field>
+                            <field name="FIELDNAME">lot_min</field>
+                            <field name="MIN">-180</field>
+                            <field name="MAX">180</field>
+                            <field name="PRECISION">0.001</field>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <value name="TYPE">
+                      <shadow type="type_null" id="3XSl0=P|xbuBHFRvav[1"></shadow>
+                      <block type="type_number" id="Re(%@6D__{bZQq^FYb~2"></block>
+                    </value>
+                    <next>
+                      <block type="input_value" id="+pCW%SZ0B~xj315qI(:[">
+                        <field name="INPUTNAME">NAME</field>
+                        <field name="ALIGN">LEFT</field>
+                        <statement name="FIELDS">
+                          <block type="field_static" id="v{n0Og{2P(,9!(uAjH%*">
+                            <field name="TEXT">Longitude East</field>
+                            <next>
+                              <block type="field_number" id="`uD6a:9~S@Do(+cde3nH">
+                                <field name="VALUE">180</field>
+                                <field name="FIELDNAME">lot_max</field>
+                                <field name="MIN">-180</field>
+                                <field name="MAX">180</field>
+                                <field name="PRECISION">0.001</field>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <value name="TYPE">
+                          <shadow type="type_null" id="3XSl0=P|xbuBHFRvav[1"></shadow>
+                          <block type="type_number" id="E%btsmliONX{gnu2G}+`"></block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="=1NtdY^ln`)O0py1X6r{" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="iNK.dm7arud3@{`QyR*-" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="5zm$.hQ^GCbCaJ?{}hfy"></shadow>
+      <block type="type_other" id="Q6NG!m$apY:f~Uo$XcD0">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="Ed?9,9UgRP^y=nXi,/Q@"></shadow>
+      <block type="type_other" id="BP_N4-A$6:FP]F3F$GG$">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="X}3tYO/pw$qh~Tf]E8s-">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="JEYU)o(ZE`8wv:hT9j=k" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">compute_y_anomaly</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="43!##eCm|`qQt8]uw:_s">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id=",(aj(KV$!2V`IPoPEO(z">
+            <field name="TEXT">Compute Y Anomaly</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="C[)LrU]UIs/^f*YLucKK">
+            <field name="INPUTNAME">y_column_name</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id="T,G^0ki1aV8.3GIx0]U~">
+                <field name="TEXT">Y anomaly column name</field>
+                <next>
+                  <block type="field_input" id="xFFollY-p27F2ZVTqof{">
+                    <field name="TEXT">y_anomaly</field>
+                    <field name="FIELDNAME">y_column</field>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="##iFC]N+jlL}fBES~|h8"></shadow>
+              <block type="type_string" id="{_|IOd.C*Xej3oG^`Kf}"></block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="G}LmDwr|CD;1NTPXhX*7" deletable="false" movable="false">
+        <field name="TEXT">Computes the Y anomaly as Y /(0.5Ho+0.5Dy)</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="7PIEWVZA1kck14:):5H6" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="wY)*)~juN=7Z{[`LH6WE"></shadow>
+      <block type="type_other" id="I|.P-mev5Bm+/1gC=vPz">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="!/T_@~Gr|ZDjZQrtq#Kt"></shadow>
+      <block type="type_other" id="[h.yHi,K/MQI1Mq{ECQl">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="@x,1end15U@KF}5(ff?r">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="~]7tg1yQd]eir1)GX5We" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">make_REE_plot</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="~}Qa?nPZ~p1P3ow5V3W*">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="@x4|=|Fn2Uzo{?AvU00M">
+            <field name="TEXT">Compute REE/REY Plot</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="0gy51)fy@]wd9NFv{8`Y">
+            <field name="INPUTNAME">NAME</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id="j1`=PL7]No$i1x@X,3[M">
+                <field name="TEXT">Outfile:</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="78t4=6q$o5?pF^]l5{7D"></shadow>
+              <block type="type_string" id="v},VY95%t)|+e^MPbo-~"></block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="^Lp^S0rx|.=+?;#Ewg*G" deletable="false" movable="false">
+        <field name="TEXT">Plots REE or REY, if Y is in the data</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="Wwa,g5[jvJ#)u(B.bsaW" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="0+OOGH|Xnhh.5;F2~[@z"></shadow>
+      <block type="type_other" id="{6mj9Vlm!Wj{OvPJk5I!">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="{b`1%R*dYLL=SoX4-c|4"></shadow>
+      <block type="type_other" id=":2xZ#TfTi.*T(T[$+6gp">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="9uCN5aWU7h@fL5M(9e~F">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="ix^L+}u5WyjC;K%{20h;" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">dataframe_writer</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="fty**p8o?Wq_O2JEkZ;{">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="V7/#`r6aEJLX{8Yd93J1">
+            <field name="TEXT">Write DataFrame as CSV</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="{;;vB/KHS0+6rxzv4aPO">
+            <field name="INPUTNAME">outfile</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_label_serializable" id="?x9lUlyqYK/Dx#vR9W77">
+                <field name="TEXT">Outfile:</field>
+                <field name="FIELDNAME">outfile</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="+Z:.eFh@Rex:7_[HU1@k"></shadow>
+              <block type="type_string" id="+B5M_C3ULO^rbq=X](/3"></block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="DboDt=uKYj.4eT7TA4`x" deletable="false" movable="false">
+        <field name="TEXT">Writes a Dataframe to a csv file</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id=".g64$pK]puJyeDDn`flj" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="nccBP[dhefoUsDl7(n~a"></shadow>
+      <block type="type_other" id="aj7YoFw`j#BzP|G5LrWq">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="*FlOV#N@B9C@?l0K|)_l"></shadow>
+      <block type="type_other" id="g`+2TJ_2Z3XC}Y(Po`e,">
+        <field name="TYPE">Dataframe</field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="!4fhoRTx3U_kECW!AXl{">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="F:j4uHuVn09Sy)Cf!Gy|" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="NONE"></mutation>
+    <field name="NAME">pipeline_fragement</field>
+    <field name="INLINE">EXT</field>
+    <field name="CONNECTIONS">NONE</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="Ro$H_{t@^.sJ]/+v]zVK">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="1Tw@3ErKJ)EpQ^,T92$n">
+            <field name="TEXT">Pipeline Fragment</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_dummy" id="i7cdo;qFetx]A/bquBk3">
+            <field name="ALIGN">LEFT</field>
+            <next>
+              <block type="input_value" id=",qs,p|ZAG;;Ph|/)LZt1">
+                <field name="INPUTNAME">pipe_name</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="lqEws8xq3-pVe8SAOY+w">
+                    <field name="TEXT">Number of this fragment</field>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="3mitN=JTzJusYAx)g(@("></shadow>
+                  <block type="type_number" id="6k%Li%M#e9q%@A29QC/a"></block>
+                </value>
+                <next>
+                  <block type="input_value" id="ldikIei4StX;p9!~`a$4">
+                    <field name="INPUTNAME">description</field>
+                    <field name="ALIGN">LEFT</field>
+                    <statement name="FIELDS">
+                      <block type="field_label_serializable" id="km=qB[U.50_TsGJtQwAH">
+                        <field name="TEXT">Description of this fragment</field>
+                        <field name="FIELDNAME">frag_description</field>
+                      </block>
+                    </statement>
+                    <value name="TYPE">
+                      <shadow type="type_null" id="h01Dio^vtA::}P*auPgZ"></shadow>
+                      <block type="type_string" id="j2*iuu^H:/^|{v{hG.vW"></block>
+                    </value>
+                    <next>
+                      <block type="input_dummy" id="rBm*+K;[RU}e{G.F#80l">
+                        <field name="ALIGN">LEFT</field>
+                        <statement name="FIELDS">
+                          <block type="field_static" id="pyPPu_=?p*6?6X_AE/l/">
+                            <field name="TEXT">Computation within this fragement</field>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="input_statement" id="TH1fyVO^0u{;r^3Lmwe`">
+                            <field name="INPUTNAME">pipe_body</field>
+                            <field name="ALIGN">LEFT</field>
+                            <value name="TYPE">
+                              <shadow type="type_null" id="fA7x`grZB=I{tMIJDbAR"></shadow>
+                            </value>
+                            <next>
+                              <block type="input_value" id="T%*|=A=Rio-?)g(])M0T">
+                                <field name="INPUTNAME">pipe_output</field>
+                                <field name="ALIGN">LEFT</field>
+                                <statement name="FIELDS">
+                                  <block type="field_static" id="b,H[X:_NsD!Tw6X)O=UG">
+                                    <field name="TEXT">Variable for output of fragment</field>
+                                  </block>
+                                </statement>
+                                <value name="TYPE">
+                                  <shadow type="type_null" id="N7vejkJ0%]]9dF!Qf]{P"></shadow>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="?yMaQetJVj9vozxT@ZgT" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="H~~=?).viRmG.FfQ%*%f" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="|u]/op5rt~4Ho(q4yTM(">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id=",KsL$5HDvZU:KO=h5u(J" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="NONE"></mutation>
+    <field name="NAME">Pipeline</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">NONE</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="|X.kx$P060reBqLSIW^)">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="BiVZEG32QKGN]XA#uDr-">
+            <field name="TEXT">Pipeline</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_dummy" id="{$JUP#@#x1X=OEgrG.?w">
+            <field name="ALIGN">LEFT</field>
+            <next>
+              <block type="input_dummy" id="x-;u!m,~R{9#^MpU/GI{">
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="|YQ+rp4a%ryxQ0=l#~Vk">
+                    <field name="TEXT">Pipeline steps</field>
+                  </block>
+                </statement>
+                <next>
+                  <block type="input_statement" id="-{Gg_5GJ(P@_`j/~V427">
+                    <field name="INPUTNAME">pipeline</field>
+                    <field name="ALIGN">LEFT</field>
+                    <value name="TYPE">
+                      <shadow type="type_null" id="w=Aq$X$Kz{NponSFwSf)"></shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="UaRf=:71?3hrRfu@-4:1" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="lQSKIFjHfUUH{Ov^t3{X" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="5PiGd$`5gO4J[bXlPFv/">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="pdh}NR_Uw=qF(GF`$m.7" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">pipeline_fragement_shadow</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_value" id=")u-5$Xm/vShBN@]vB==j">
+        <field name="INPUTNAME">pipe_fragement</field>
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_label_serializable" id="iKwSSMDk+2_*Y0gr!301">
+            <field name="TEXT">pipeline fragment</field>
+            <field name="FIELDNAME">fragement_number</field>
+          </block>
+        </statement>
+        <value name="TYPE">
+          <shadow type="type_null" id="!C4P`#7_f;#{#lBSi0pK"></shadow>
+          <block type="type_number" id="?H.[q(ph5X1(Zb=GuSt4"></block>
+        </value>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="6d7_ecL0abUL$ggPi=0g" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="q0Lm/S~BWglpg:}[;5QN" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="%RovOh[-TQcV^~A7n+Ss"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="$=v~/8UmSrBijL@EPY{="></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="OoTnu=k|`lQC#}oTp]9+">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="x~Lr/sJr_bv`oX7n%hUx" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">df_merge</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="0AOpZ*ywH82wsSodAQ-Q">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="xNP1t)B$)O%O)jM,biD=">
+            <field name="TEXT">Merge Dataframe</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_dummy" id="@N$i;6RYS`ln~mU/Me?7">
+            <field name="ALIGN">LEFT</field>
+            <next>
+              <block type="input_value" id="sf!LwltMI`;5_RrpWh8C">
+                <field name="INPUTNAME">Frame A</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_label_serializable" id="Q8~vM28dzsqw%Hwr)z=A">
+                    <field name="TEXT">Frame A</field>
+                    <field name="FIELDNAME">df_a</field>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="@f:wOqfd$dnrlbEcfZ90"></shadow>
+                </value>
+                <next>
+                  <block type="input_value" id="(|xrEdXW@eopMUYC.Zxr">
+                    <field name="INPUTNAME">Frame B</field>
+                    <field name="ALIGN">LEFT</field>
+                    <statement name="FIELDS">
+                      <block type="field_label_serializable" id="ax05[AfApHbp%koa%k2c">
+                        <field name="TEXT">Frame B</field>
+                        <field name="FIELDNAME">df_b</field>
+                      </block>
+                    </statement>
+                    <value name="TYPE">
+                      <shadow type="type_null" id="0m0;uj;Zv6sj:5V;)8K7"></shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="fR4#MA]-HAWgX5d)_@DI" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="K]aUd@$cDb_!`IN4bL~w" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="{$UItP$Cf[L4ct}NhVH#"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="cQBL@%3gIaJm_q5ADOsC"></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="KRAKu[3LM8lD5Dtwb/{5">
+        <mutation colour="#a5805b"></mutation>
+        <field name="HUE">30</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="V)N@T:]S9{(HHtmKqdDE" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">Sava Dataframe as Variable</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id=")E9b31R!y!XzqMmArVPz">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="|?%p/8{{FHM,+t/@Y.t1">
+            <field name="TEXT">Save Dataframe as Variable</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="LA).502(/P_6S)skabt@">
+            <field name="INPUTNAME">varibale_name</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_label_serializable" id="Cub}e*o@4|%BOzoFW+(i">
+                <field name="TEXT">Variable name:</field>
+                <field name="FIELDNAME">var</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="NK5.iunNbPe=/HW27=h+"></shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="[X-}JpSK~M(2SxGpMq31" deletable="false" movable="false">
+        <field name="TEXT">Makes the dataframe accessible in a variable</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="S;:S9e;HbK[q9qGF2P*!" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="Dvp{[)584j}=y;W@]s})"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="aIzNr/`,f~(9e-$.^3=@"></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="A5/i04Tn*%mTAyGV`*IZ">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="U_kpDPp~-%Fz*;JL!:Li" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">Get_tetraden_model</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="d/#hu6y.W)6xLCss=V%+">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="8s3Iu=vq)2EmS}?9]`E*">
+            <field name="TEXT">Fit Tetraden and model</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_dummy" id="EN5IC*U1x:`NHMFF_kf}">
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id="JcCiGLIA=U?ZNrRqE~lm">
+                <field name="TEXT">Should save the model</field>
+                <next>
+                  <block type="field_dropdown" id="bzZQi.}=qkoANy8xA}$Q">
+                    <mutation options="[&quot;text&quot;,&quot;text&quot;,&quot;text&quot;]"></mutation>
+                    <field name="FIELDNAME">NAME</field>
+                    <field name="USER0">yes</field>
+                    <field name="CPU0">write_model</field>
+                    <field name="USER1">no</field>
+                    <field name="CPU1">discard_model</field>
+                    <field name="USER2">option</field>
+                    <field name="CPU2">OPTIONNAME</field>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="oYZ2bJYt`)p`#MY=ot$R" deletable="false" movable="false">
+        <field name="TEXT">Fit the lambda and tau parameters describing the tetraden effect in the REE pattern</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="?S8%2y$E9G;2([.(X`DX" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="@s~nAPpv_mI?VC!or$iv"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="YhH3@WDIyvfE#sq:5ax}"></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="AMV9?+,Qxm5n7cp|HK8|">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="Vl?0CT[rx,mNR.ix5j4)" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="NONE"></mutation>
+    <field name="NAME">Select_columns</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">NONE</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="G7-zUl[f=VbS$XK##Okn">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="PzA~}AI]CX*d50~:B%w{">
+            <field name="TEXT">Select Columns</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="]F:1%2Ro,EadhgNXRH`W">
+            <field name="INPUTNAME">columns</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_label_serializable" id="G;a3?(W6G`6@nNLf]i[h">
+                <field name="TEXT">columns</field>
+                <field name="FIELDNAME">columns</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="s.2.n@:Uxp`+hIprpo.W"></shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="6U^:iY7|%HF=u}s5V7i," deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="lGt)71e+u](N82Q;+/VL" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="@kAO0?hd}H*Ht[dH|Bgy">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="g2Qxn6ulrpDG9ouRb(2$" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">plot_basemap</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="j-b`{isoOX9wwd2/):oJ">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="gd,ZCq8_vSviw#Hvz#IB">
+            <field name="TEXT">Plot Locations of Samples on Map</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="`Kq|~W~c?aAxiIF1=r}l">
+            <field name="INPUTNAME">NAME</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_label_serializable" id="P6HL3r^*tLu@@F9Ovhe{">
+                <field name="TEXT">Outfile:</field>
+                <field name="FIELDNAME">NAME</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="ZjKt@2DBN4fP7$#@9`}~"></shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="vtZ^#@kHJqSSN/_2%2fv" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="C_^q*}.mFcU$y0NOPGV4" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="4O7wf[i)3`{lial(_3Rf"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="`t3*`F?[ez~80fd28tXw"></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="e/y~h+lz}R4le1f:7[2:">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="`j1I?{^N:r1UwBmVjWq*" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">dendogram</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id="NoX0O5/59yi6|vL1M3TF">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id="6wSdh0.+1)NvvoWBsAeo">
+            <field name="TEXT">Create Dendogram</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="Bw.0hIV*FRNB(F3rgLpK">
+            <field name="INPUTNAME">columns</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id=":o!ck{e38-Bz!Or*F3n^">
+                <field name="TEXT">Columns:</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="7#C;BTT=r4T^3.p#Gf[4"></shadow>
+            </value>
+            <next>
+              <block type="input_value" id="]uP;AL^ZD_(AI2eq72(v">
+                <field name="INPUTNAME">outfile</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="hkJYxZ(:0GEzxkY~~p.6">
+                    <field name="TEXT">Outfile:</field>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="HKRyH.6J_3pjMUy#xh3n"></shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="53#uk{ih{L;Hngd0:KB9" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="b;-G^,oNB(.hz`;Ai6AY" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="IW`?yU`:h7s({xPEJn|4"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="$9j}`d9nop4{RKO8:E6~"></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="j?4Nk*FDt(}:,O-%Rf+4">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block><block type="factory_base" id="nUj|J~T2KFs[!Q*Q=}R%" deletable="false" movable="false" x="10" y="10">
+    <mutation connections="BOTH"></mutation>
+    <field name="NAME">cluster_hirachical</field>
+    <field name="INLINE">AUTO</field>
+    <field name="CONNECTIONS">BOTH</field>
+    <statement name="INPUTS">
+      <block type="input_dummy" id=",W:epSJ3:ZzT8tL^oj(%">
+        <field name="ALIGN">LEFT</field>
+        <statement name="FIELDS">
+          <block type="field_static" id=",9!_3GoiBI}0r.^0kYik">
+            <field name="TEXT">Cluster Data Hirachically</field>
+          </block>
+        </statement>
+        <next>
+          <block type="input_value" id="1X96B?7!{LDA_8j8z8b@">
+            <field name="INPUTNAME">columns</field>
+            <field name="ALIGN">LEFT</field>
+            <statement name="FIELDS">
+              <block type="field_static" id="hf{n0sYHCVZ}Us:$WaDv">
+                <field name="TEXT">Columns:</field>
+              </block>
+            </statement>
+            <value name="TYPE">
+              <shadow type="type_null" id="u4*uL8pN)w/L8(XsLFal"></shadow>
+            </value>
+            <next>
+              <block type="input_value" id="R[9wa$xbeYL$$4MF6nSi">
+                <field name="INPUTNAME">threashold</field>
+                <field name="ALIGN">LEFT</field>
+                <statement name="FIELDS">
+                  <block type="field_static" id="RiJY-.T4O@O`:y,p,cY8">
+                    <field name="TEXT">Distance Threshold:</field>
+                  </block>
+                </statement>
+                <value name="TYPE">
+                  <shadow type="type_null" id="D:c]N^b;`q:znQbE=4(;"></shadow>
+                </value>
+                <next>
+                  <block type="input_value" id="7:X`LU~jcl;=Q!?[94u~">
+                    <field name="INPUTNAME">label_columns</field>
+                    <field name="ALIGN">LEFT</field>
+                    <statement name="FIELDS">
+                      <block type="field_static" id="kEYmqG0=Yp;S{sSjH6LF">
+                        <field name="TEXT">Label Column:</field>
+                      </block>
+                    </statement>
+                    <value name="TYPE">
+                      <shadow type="type_null" id="MF?wJn7d?I/eYqLP8bES"></shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <value name="TOOLTIP">
+      <block type="text" id="FwNF2yQfNHQkp]qbFMSd" deletable="false" movable="false">
+        <field name="TEXT">Computes cluster labels and adds them to the dataframe under given column name</field>
+      </block>
+    </value>
+    <value name="HELPURL">
+      <block type="text" id="@,wbvFKBb|j^}.Z`ie^n" deletable="false" movable="false">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+    <value name="TOPTYPE">
+      <shadow type="type_null" id="h/n^Y%eKs#y:4Y:i%]Wg"></shadow>
+    </value>
+    <value name="BOTTOMTYPE">
+      <shadow type="type_null" id="ky6BQ=NoaL0-UUw[(+,z"></shadow>
+    </value>
+    <value name="COLOUR">
+      <block type="colour_hue" id="|5w*[K#f6B2x?@g3{r#2">
+        <mutation colour="#5b67a5"></mutation>
+        <field name="HUE">230</field>
+      </block>
+    </value>
+  </block></xml>
